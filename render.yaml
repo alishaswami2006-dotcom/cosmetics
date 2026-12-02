@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: lumea-paris-cosmetics
+    runtime: node
+    plan: free
+    buildCommand: npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: FREE_SHIPPING_THRESHOLD
+        value: "50"
+      - key: STANDARD_SHIPPING_FEE
+        value: "8.5"
